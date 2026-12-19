@@ -1,0 +1,83 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+header {
+  text-align: center;
+  border-bottom: 1px solid #b8b8b8;
+}
+
+.preliv {
+  display: inline-block;
+  background: linear-gradient(to right, deeppink, deepskyblue);
+  background-clip: text;
+  color: transparent;
+}
+
+a {
+  display: inline-block;
+  padding: 15px;
+  color: #000000;
+  text-decoration: none;
+}
+
+.trenutna {
+  color: #c040c0;
+  font-weight: bold;
+}
+
+.kartice {
+  display: flex;
+}
+
+.kartica {
+  flex: 1;
+  margin: 10px;
+  padding: 20px;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+h1 {
+  color: #c040c0;
+}
+
+.index {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.veliko {
+  font-size: 90px;
+}
+
+.gumb {
+  display: inline-block;
+  padding: 10px 30px;
+  background-color: #0071e3;
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 25px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+}
+
+input, textarea, button {
+  display: block;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #b8b8b8;
+}

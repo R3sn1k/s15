@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <title>Kontakt</title>
+  <meta name="description" content="Papirna postaja je papirnica iz Krškega.">
+  <meta property="og:title" content="Kontakt">
+  <meta property="og:description" content="Papirna postaja je papirnica iz Krškega.">
+  <link rel="stylesheet" href="slog.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html">Domov</a>
+      <a href="about.html">O nas</a>
+      <a href="preference.html">Ponudba</a>
+      <a href="kontakt.html" class="trenutna">Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Kontakt</h1>
+    <p>Pišite nam</p>
+
+    <form action="mailto:info@papirnapostaja.si" method="post">
+      <label for="ime">Ime</label>
+      <input type="text" id="ime" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+
+      <label for="sporocilo">Sporocilo</label>
+      <textarea id="sporocilo"></textarea>
+
+      <button type="submit" class="gumb">Pošlji</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>Avtor: Matic Golob</p>
+  </footer>
+
+</body>
+</html>
